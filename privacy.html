@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- Content Security Policy: consente solo le origini realmente usate dal sito
-       (Umami, Google Fonts, mappa OpenStreetMap). Nessun 'unsafe-eval'. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://cloud.umami.is; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloud.umami.is; frame-src https://www.openstreetmap.org; form-action 'self'" />
+       (Umami, mappa OpenStreetMap). Nessun 'unsafe-eval'. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://cloud.umami.is; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://cloud.umami.is https://gateway.umami.is; frame-src https://www.openstreetmap.org; form-action 'self'" />
 
   <title data-i18n="privacy_page_title">Privacy policy — Marimeo</title>
   <meta name="description" data-i18n="privacy_meta_desc" content="Informativa sul trattamento dei dati personali (GDPR) dell'Associazione Giovanile Marimeo." />
@@ -17,9 +17,6 @@
   <link rel="apple-touch-icon" href="assets/img/favicon.png" />
   <meta name="theme-color" content="#2F4798" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/style.css" />
 
@@ -112,8 +109,7 @@
         <p data-i18n="priv_s4_p">Questo sito si appoggia ad alcuni servizi esterni che possono trattare dati per proprio conto:</p>
         <ul>
           <li data-i18n="priv_s4_li1" data-i18n-html><strong>Google Forms</strong> — utilizzato per il modulo di iscrizione come socio. I dati inseriti nel modulo sono trattati da Google secondo la sua informativa privacy.</li>
-          <li data-i18n="priv_s4_li2" data-i18n-html><strong>Google Fonts</strong> — i caratteri tipografici sono caricati dai server di Google, che per motivi tecnici può ricevere l'indirizzo IP del visitatore.</li>
-          <li data-i18n="priv_s4_li3" data-i18n-html><strong>OpenStreetMap</strong> — la mappa della casetta dell'acqua è incorporata da OpenStreetMap.</li>
+          <li data-i18n="priv_s4_li3" data-i18n-html><strong>OpenStreetMap</strong> — la mappa della casetta dell'acqua viene caricata da OpenStreetMap solo se il visitatore clicca su «Mostra la mappa»; in quel momento OpenStreetMap riceve l'indirizzo IP del visitatore.</li>
           <li data-i18n="priv_s4_li4" data-i18n-html><strong>Umami</strong> — statistiche di visita anonime e aggregate. Umami <strong>non utilizza cookie</strong>, non raccoglie dati personali e non traccia i singoli utenti tra siti diversi. I dati (come pagine viste e provenienza approssimativa) sono trattati in forma anonima da Umami secondo la sua informativa privacy.</li>
         </ul>
 

@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- Content Security Policy: consente solo le origini realmente usate dal sito
-       (Umami, Google Fonts, mappa OpenStreetMap). Nessun 'unsafe-eval'. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://cloud.umami.is; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloud.umami.is; frame-src https://www.openstreetmap.org; form-action 'self'" />
+       (Umami, mappa OpenStreetMap). Nessun 'unsafe-eval'. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://cloud.umami.is; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://cloud.umami.is https://gateway.umami.is; frame-src https://www.openstreetmap.org; form-action 'self'" />
 
   <title data-i18n="page_title">Associazione giovanile Marimeo · Casetta dell'acqua a Scauri di Minturno</title>
   <meta name="description" data-i18n="meta_desc" content="Marimeo, associazione giovanile: gestiamo la casetta dell'acqua a Scauri, frazione di Minturno (LT), vicino Formia. Acqua da 5 cent/L, meno plastica, meno CO2." />
@@ -31,9 +31,6 @@
   <link rel="apple-touch-icon" href="assets/img/favicon.png" />
   <meta name="theme-color" content="#2F4798" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/style.css" />
 
@@ -324,12 +321,11 @@
                 <div class="map-embed-wrap">
                   <iframe
                     class="map-embed"
-                    src="https://www.openstreetmap.org/export/embed.html?bbox=13.6949%2C41.2566%2C13.7029%2C41.2606&layer=mapnik&marker=41.2585642%2C13.6988841"
+                    data-src="https://www.openstreetmap.org/export/embed.html?bbox=13.6949%2C41.2566%2C13.7029%2C41.2606&layer=mapnik&marker=41.2585642%2C13.6988841"
                     title="Mappa della casetta dell'acqua di Scauri"
-                    loading="lazy"
                     referrerpolicy="no-referrer-when-downgrade"
                     allowfullscreen></iframe>
-                  <button type="button" class="map-embed-guard" aria-label="Attiva la mappa per interagire"></button>
+                  <button type="button" class="map-embed-guard"><span class="map-embed-load" data-i18n="map_load">Mostra la mappa</span><small class="map-embed-note" data-i18n="map_load_note">Caricata da OpenStreetMap</small></button>
                 </div>
                 <div class="map-foot">
                   <div>
