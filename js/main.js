@@ -170,11 +170,19 @@
     }
   }
 
-  /* ---------- Mappa: interazione solo al click (blocca lo zoom da scroll) ---------- */
+  /* ---------- Mappa: caricata solo al primo click (nessuna richiesta a
+     OpenStreetMap prima), poi interazione solo al click (blocca lo zoom da scroll) ---------- */
   document.querySelectorAll(".map-embed-wrap").forEach((wrap) => {
     const guard = wrap.querySelector(".map-embed-guard");
+    const frame = wrap.querySelector("iframe[data-src]");
     if (!guard) return;
-    guard.addEventListener("click", () => wrap.classList.add("is-active"));
+    guard.addEventListener("click", () => {
+      if (frame && !frame.getAttribute("src")) {
+        frame.setAttribute("src", frame.dataset.src);
+        wrap.classList.add("is-loaded");
+      }
+      wrap.classList.add("is-active");
+    });
     wrap.addEventListener("mouseleave", () => wrap.classList.remove("is-active"));
   });
 })();

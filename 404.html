@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- Content Security Policy: consente solo le origini realmente usate dal sito
-       (Umami, Google Fonts, mappa OpenStreetMap). Nessun 'unsafe-eval'. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://cloud.umami.is; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloud.umami.is; frame-src https://www.openstreetmap.org; form-action 'self'" />
+       (Umami, mappa OpenStreetMap). Nessun 'unsafe-eval'. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://cloud.umami.is; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://cloud.umami.is https://gateway.umami.is; frame-src https://www.openstreetmap.org; form-action 'self'" />
 
   <title data-i18n="notfound_page_title">Pagina non trovata (404) — Marimeo</title>
   <meta name="description" data-i18n="notfound_meta_desc" content="La pagina che cerchi non esiste o è stata spostata. Torna alla home di Marimeo." />
@@ -18,9 +18,6 @@
   <link rel="apple-touch-icon" href="/assets/img/favicon.png" />
   <meta name="theme-color" content="#2F4798" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Percorsi assoluti: la 404 di GitHub Pages viene servita anche su URL
        profondi (es. /x/y/z), quindi i path relativi si romperebbero. -->
