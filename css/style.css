@@ -502,11 +502,15 @@ h1, h2, h3, h4 {
 .map-embed { width: 100%; height: 220px; border: 0; border-top: var(--border); border-bottom: var(--border); flex: 1 1 auto; }
 .map-embed-guard { position: absolute; inset: 0; margin: 0; padding: 0; border: 0; background: transparent; cursor: pointer; }
 .map-embed-wrap.is-active .map-embed-guard { pointer-events: none; }
-.map-embed-wrap:not(.is-loaded) { background: var(--cyan); }
-.map-embed-wrap:not(.is-loaded) .map-embed-guard { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.25rem; }
+.map-embed-wrap:not(.is-loaded) { background: var(--cyan) url("../assets/img/mappa-casetta.webp") center / cover no-repeat; }
+.map-embed-wrap.is-loaded .map-embed-attrib { display: none; }
+.map-embed-attrib { position: absolute; right: 0; bottom: 0; font-family: var(--font-body); font-size: 0.65rem; color: var(--black); background: rgba(255,255,255,0.8); padding: 0.1rem 0.35rem; }
+.map-embed-wrap:not(.is-loaded) { border-top: var(--border); border-bottom: var(--border); }
+.map-embed-wrap:not(.is-loaded) .map-embed { visibility: hidden; }
+.map-embed-wrap:not(.is-loaded) .map-embed-guard { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 0.25rem; padding-bottom: 1.6rem; }
 .map-embed-wrap.is-loaded .map-embed-load, .map-embed-wrap.is-loaded .map-embed-note { display: none; }
 .map-embed-load { font-family: var(--font-body); font-weight: 800; text-transform: uppercase; color: var(--black); background: var(--yellow); border: var(--border); padding: 0.5rem 1rem; }
-.map-embed-note { font-family: var(--font-body); font-size: 0.8rem; color: var(--black); }
+.map-embed-note { font-family: var(--font-body); font-size: 0.8rem; color: var(--black); background: rgba(255,255,255,0.85); padding: 0.1rem 0.4rem; }
 .map-foot { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.3rem; }
 .map-foot > div { display: flex; flex-direction: column; }
 .map-foot .btn { white-space: nowrap; flex-shrink: 0; }
